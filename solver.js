@@ -32,7 +32,7 @@ export default function solver(cols, rows, horizontalClues, verticalClues) {
 
       for (const x in grid[0]) {
         if (row[x] != 0 && row[x] != grid[y][x]) changed = true
-        grid[y] = row
+        grid[y][x] = row[x]
       }
     }
   }
